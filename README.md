@@ -17,7 +17,7 @@
 ## 🔭 About Me
 
 - 💻 Working on a **VS Code Clone**
-- 🌱 Learning **Go**
+- 🌱 Learning **Rust**
 - ⚡ Building a **Startup Project**
 - 🧠 Passionate about the **MERN stack** and **data science**
 - 📫 Reach me at **samohamedabrar2005@gmail.com**
